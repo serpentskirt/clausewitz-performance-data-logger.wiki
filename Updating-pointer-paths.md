@@ -28,15 +28,15 @@ As there is a lot of stuff in the game's memory, it may very well be that there 
 ![Changing the current day](https://raw.githubusercontent.com/wiki/serpentskirt/clausewitz-performance-data-logger/images/006_change_day.png?v06-04-2019)
 
 8. Do a **Next Scan** for **792001** value, scanning for **Exact Value**;
-![Configuring next scan](https://raw.githubusercontent.com/wiki/serpentskirt/clausewitz-performance-data-logger/images/007_days_next_scan?v06-04-2019)
+![Configuring next scan](https://raw.githubusercontent.com/wiki/serpentskirt/clausewitz-performance-data-logger/images/007_days_next_scan.png?v06-04-2019)
 
 9. Repeat steps 7-8 until there is only one result left. Double click it to add result's address to the list;
-![Days scan final result](https://raw.githubusercontent.com/wiki/serpentskirt/clausewitz-performance-data-logger/images/008_days_final_result?v06-04-2019)
+![Days scan final result](https://raw.githubusercontent.com/wiki/serpentskirt/clausewitz-performance-data-logger/images/008_days_final_result.png?v06-04-2019)
 
 10. Double click on the **No description** field in the address list to change its description;
-![Changing description](https://raw.githubusercontent.com/wiki/serpentskirt/clausewitz-performance-data-logger/images/009_add_result?v06-04-2019)
+![Changing description](https://raw.githubusercontent.com/wiki/serpentskirt/clausewitz-performance-data-logger/images/009_add_result.png?v06-04-2019)
 
 11. Set description to **days_first_scan**;
-![Change Description dialog](https://raw.githubusercontent.com/wiki/serpentskirt/clausewitz-performance-data-logger/images/010_rename_result?v06-04-2019)
+![Change Description dialog](https://raw.githubusercontent.com/wiki/serpentskirt/clausewitz-performance-data-logger/images/010_rename_result.png?v06-04-2019)
 
 The memory address which contains the current day value has been identified. However, due to the way how memory is being allocated in applications, this address will be different next time the game is launched. Correct pointer path, on the other hand, will always lead to address with value of interest.
