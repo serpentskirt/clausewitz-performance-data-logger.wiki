@@ -1,0 +1,1 @@
+This page describes how to update memory offsets using CheatEngine. Steam version of Stellaris will be used.
